@@ -34,7 +34,8 @@ const SignUp = () => {
             return handleError("All fields are required");
         }
         try {
-            const url = "http://localhost:3000/api/auth/register";
+            // const url = "http://localhost:3000/api/auth/register";
+          const url = "https://mern-auth-1-weld.vercel.app/api/auth/register";
             const response = await fetch(url, {
                 method: "POST", 
                 headers: {

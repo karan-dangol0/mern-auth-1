@@ -8,7 +8,7 @@ const Home = () => {
   const [productsDetails, setProductsDetails] = useState([]);
   const navigate = useNavigate();
 
-  
+
   const handleLogout = () => {
     localStorage.removeItem("token");
     localStorage.removeItem("loggedInUser");
@@ -24,7 +24,8 @@ const Home = () => {
 
   const fetchProducts = async () => {
     try {
-      const url = "http://localhost:3000/products";
+      // const url = "http://localhost:3000/products";
+      const url = "https://mern-auth-1-weld.vercel.app/products";
       
         /*const headers = {
           headers: {

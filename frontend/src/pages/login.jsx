@@ -31,7 +31,8 @@ const Login = () => {
     }
     
     try {
-      const url = "http://localhost:3000/api/auth/login";
+      // const url = "http://localhost:3000/api/auth/login";
+      const url = "https://mern-auth-1-weld.vercel.app/api/auth/login";
       const response = await fetch(url, {
         method: "POST",
         headers: {
